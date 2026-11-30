@@ -896,6 +896,11 @@ kuitenkin on, ja se on suomalaiselle pelaajalle se tärkeämpi: <strong>lisenssi
 <h2>Lisenssi ratkaisee — ja se on tässä parempi</h2>
 <p>Betbayn pelilisenssi on <strong>Maltan peliviranomaisen MGA/B2C/233/2013</strong>, myönnetty
 2.7.2013 yhtiölle LCS Limited (C-64070, TA' Xbiex, Malta), joka myös operoi sivustoa.</p>
+<p><strong>Sama yhtiö, sama lisenssi:</strong> <a href="/casino/royal-rook/">Royal Rook</a> toimii
+täsmälleen samalla lisenssinumerolla ja saman L.C.S Limitedin alla. Kyse on saman operaattorin
+kahdesta brändistä. Royal Rookin tervetuliaispaketti on suurempi (350 % jopa 2 000 €) ja sen
+kierrätys kevyempi (30x vastaan 35x), joten jos valitset näiden kahden väliltä, vertailu kannattaa
+tehdä tarjousten eikä lisenssin perusteella — se on sama.</p>
 <p>Malta kuuluu ETA-alueeseen, joten <strong>voitot ovat suomalaiselle pelaajalle
 verovapaita</strong>. Sama paketti Anjouanin lisenssillä toimivalta kasinolta tarkoittaisi, että
 voitot ovat Suomessa veronalaista tuloa. Kun tarjous on identtinen, lisenssi on ainoa ero joka
@@ -1106,8 +1111,159 @@ verovapaita voittoja, mikä on useimmille pelaajille enemmän rahaa kuin yksikä
   showNoReview: false,
 };
 
+/**
+ * Royal Rook — reviewed 2026-11-30.
+ *
+ * Source: Royal Rook's own Finnish welcome-package page with its 15 numbered
+ * terms, plus the site footer.
+ *
+ * SISTER SITE OF BETBAY — the same licence NUMBER, not merely the same
+ * regulator: MGA/B2C/233/2013 issued to L.C.S Limited, C-64070, at the same
+ * Ta' Xbiex address, served through the same affiliate network and tracking id.
+ * It also runs the same platform as Betbay and Lunaloots (same deposit-URL
+ * shape, same Big(ger) Bass Splash free spins, same "the English version
+ * prevails" clause).
+ *
+ * The OFFERS differ, and Royal Rook's is materially better: 350 % to 2 000 €
+ * with 30x wagering against Betbay's 225 % to 1 500 € at 35x, and 1 000 free
+ * spins against 500. Both reviews cross-link, because "these two are the same
+ * company" is the single most useful thing a reader comparing them can know.
+ *
+ * THE ARITHMETIC IS UNUSUAL HERE and the review states it: collecting the full
+ * 2 000 € needs 1 750 € of deposits, so for once the bonus exceeds what you put
+ * in. That is a genuine point in its favour and it is made plainly — as is the
+ * 40 500 € of turnover the first tier alone demands.
+ */
+const ROYAL_ROOK: CasinoReview = {
+  slug: "royal-rook",
+  name: "Royal Rook",
+  url: "/casino/royal-rook/",
+  ctaSlug: "royal-rook",
+  logoUrl: "/wp-content/uploads/royal-rook-logo.jpg",
+  logoAlt: "Royal Rook -logo: punainen R-kirjain kruunulla ja valkoinen ROYAL ROOK -teksti",
+  ratingOverall: 4.5,
+  subRatings: [],
+  bonusText: "350 % jopa 2 000 € + 1 000 IK (1.–3. talletus)",
+  license: "MGA (Malta) – MGA/B2C/233/2013",
+  paymentMethods: [],
+  providers: ["Pragmatic Play"],
+  verdict:
+    "Royal Rookin tervetuliaispaketti on tämän vertailun suurin: 350 % kolmelta talletukselta, " +
+    "enintään 2 000 € ja 1 000 ilmaiskierrosta. Poikkeuksellista on, että koko bonuksen saaminen " +
+    "vaatii 1 750 euron talletukset — bonusta saa siis enemmän kuin tallettaa. Kierrätys on 30 x " +
+    "talletus ja bonus, mikä on raskas mutta alan keskitasoa. Tärkein etu on kuitenkin Maltan " +
+    "MGA-lisenssi: voitot ovat suomalaiselle pelaajalle verovapaita.",
+  foundedYear: null,
+  minDeposit: "25 €",
+  support: { liveChat: true },
+  templateClaims: { registrationFree: false },
+  pros: [
+    "MGA-lisenssi Maltalta — voitot verovapaita suomalaispelaajalle",
+    "Vertailun suurin paketti: jopa 2 000 € ja 1 000 ilmaiskierrosta",
+    "Bonusta saa enemmän kuin tallettaa: 1 750 € talletuksia → 2 000 € bonusta",
+    "Vähimmäistalletus 25 € per porras",
+  ],
+  cons: [
+    "Kierrätys 30 x talletus JA bonus — ensimmäisestä portaasta 40 500 € panoksia",
+    "Ilmaiskierrokset vanhenevat 7 päivässä aktivoinnista",
+    "Kierroksen arvo 0,10 €, joten 1 000 kierrosta on 100 € — ei 1 000 €",
+    "Sama yhtiö ja lisenssi kuin Betbaylla; tarjoukset eivät ole riippumattomia",
+  ],
+  reviewHtml: `
+<p><strong>Royal Rook</strong> tarjoaa uudelle pelaajalle kolmen talletuksen paketin, jota kasino
+markkinoi nimellä <strong>"350 % jopa 2 000 € ja 1 000 ilmaiskierrosta"</strong>. Se on tämän
+vertailun suurin tervetuliaistarjous, ja kasino toimii Maltan MGA-lisenssillä — eli voitot ovat
+Suomessa verovapaita. Alla ehdot sellaisina kuin kasino ne itse julkaisee.</p>
+
+<h2>Paketin kolme porrasta</h2>
+<table>
+  <thead>
+    <tr><th>Talletus</th><th>Bonus</th><th>Enintään</th><th>Ilmaiskierroksia</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1. talletus</td><td>125 %</td><td>750 €</td><td>250</td></tr>
+    <tr><td>2. talletus</td><td>100 %</td><td>750 €</td><td>250</td></tr>
+    <tr><td>3. talletus</td><td>125 %</td><td>500 €</td><td>500</td></tr>
+    <tr><td><strong>Yhteensä</strong></td><td><strong>350 %</strong></td><td><strong>2 000 €</strong></td><td><strong>1 000</strong></td></tr>
+  </tbody>
+</table>
+<p>Vähimmäistalletus on <strong>25 euroa jokaisessa portaassa</strong>, ja bonus on valittava
+talletuksen yhteydessä pudotusvalikosta — sitä ei anneta automaattisesti.</p>
+
+<h2>Tässä paketissa bonus on talletuksia suurempi</h2>
+<p>Yleensä suuri "yhteensä"-luku tarkoittaa, että koko bonuksen lunastaminen vaatii vielä
+suuremmat talletukset. Royal Rookilla on toisin päin. Kun jokainen porras talletetaan kattoon
+asti:</p>
+<ul>
+  <li>1. talletus 600 € → bonus 750 €</li>
+  <li>2. talletus 750 € → bonus 750 €</li>
+  <li>3. talletus 400 € → bonus 500 €</li>
+</ul>
+<p>Eli <strong>1 750 euron talletuksilla saa 2 000 euron bonuksen</strong>. Tämä on harvinaista ja
+aito etu — useimmissa kolmen portaan paketeissa suhde on päinvastainen. Huomaa silti, että
+prosentit eivät ole yhden talletuksen kertoimia: yksikään talletus ei saa 350 prosentin bonusta.</p>
+
+<h2>Kierrätys</h2>
+<ul>
+  <li><strong>Kierrätys:</strong> 30 x <strong>sekä talletus että bonus</strong></li>
+  <li><strong>Ilmaiskierrosten voitot:</strong> 30 x voittosumma</li>
+  <li><strong>Aikaa:</strong> 30 vuorokautta bonuksen aktivoinnista</li>
+  <li><strong>Ilmaiskierrokset:</strong> voimassa 7 vuorokautta aktivoinnista, sen jälkeen
+      käyttämättömät menetetään</li>
+</ul>
+<p>Esimerkki ensimmäisestä portaasta: 600 euron talletus ja 750 euron bonus tarkoittavat
+<strong>(600 + 750) x 30 = 40 500 euron</strong> panostusta ennen kuin nostaminen on mahdollista.
+Luku on syytä suhteuttaa bonuksen kokoon — 30-kertainen kierrätys talletuksesta ja bonuksesta on
+alan keskitasoa, mutta suurella bonuksella myös vaadittu panostus kasvaa suureksi.</p>
+
+<h2>Ilmaiskierrokset</h2>
+<p>Kaikki 1 000 kierrosta annetaan samaan peliin, Pragmatic Playn <strong>Bigger Bass Splash</strong>
+-kolikkopeliin, ja kierroksen arvo on <strong>0,10 €</strong>. Tuhat kierrosta on siis rahassa
+<strong>100 euroa</strong>, ei tuhatta. Kierrokset on käytettävä seitsemässä vuorokaudessa
+aktivoinnista.</p>
+
+<h2>Lisenssi ja verotus</h2>
+<p>RoyalRook on <strong>L.C.S Limited</strong>in ylläpitämä (yritystunnus C-64070, osoite
+Ta' Xbiex, Malta). Kasinolla on <strong>Maltan peliviranomaisen lisenssi MGA/B2C/233/2013</strong>,
+myönnetty 2.7.2013.</p>
+<p>Malta kuuluu ETA-alueeseen, joten <strong>voitot ovat suomalaiselle pelaajalle
+verovapaita</strong>. Tämä on iso etu verrattuna Curaçaon tai Anjouanin lisenssillä toimiviin
+kasinoihin, joiden voitoista maksetaan Suomessa veroa. Muita ETA-lisensoituja vaihtoehtoja on
+<a href="/verovapaat-kasinot-2026-lista-vertailu-ja-valinnan-avaimet/">verovapaiden kasinoiden
+vertailussa</a>.</p>
+<p><strong>Huomionarvoista:</strong> <a href="/casino/betbay/">Betbay</a> toimii
+<strong>täsmälleen samalla lisenssillä ja samalla yhtiöllä</strong> (MGA/B2C/233/2013, L.C.S
+Limited). Kyse on saman operaattorin kahdesta brändistä, eivätkä niiden tarjoukset ole toisistaan
+riippumattomia. Royal Rookin paketti on näistä kahdesta suurempi ja kierrätykseltään kevyempi.</p>
+
+<h2>Yhteenveto</h2>
+<p>Royal Rook yhdistää kaksi asiaa, jotka harvoin esiintyvät yhdessä: ETA-lisenssin ja
+poikkeuksellisen suuren bonuspaketin. Verovapaus on suomalaiselle pelaajalle rahassa mitattava etu,
+ja se, että bonusta saa talletuksia enemmän, on aito poikkeus alan käytännöstä. Vastapainona
+30-kertainen kierrätys talletuksesta ja bonuksesta tuottaa suurilla summilla hyvin suuren
+panostusvaatimuksen, ja ilmaiskierrosten seitsemän vuorokauden voimassaolo on lyhyt. Paketti sopii
+pitkäjänteiselle kolikkopelaajalle; satunnaispelaajalle ensimmäinen porras yksin on järkevämpi
+tapa aloittaa.</p>
+`.trim(),
+  bonusesHtml: `
+<p><strong>Tervetuliaispaketti (1.–3. talletus):</strong></p>
+<ul>
+  <li>1. talletus: 125 % enintään 750 € + 250 ilmaiskierrosta</li>
+  <li>2. talletus: 100 % enintään 750 € + 250 ilmaiskierrosta</li>
+  <li>3. talletus: 125 % enintään 500 € + 500 ilmaiskierrosta</li>
+  <li>Yhteensä 350 % / enintään 2 000 € + 1 000 ilmaiskierrosta</li>
+  <li>Vähimmäistalletus 25 € jokaisessa portaassa; bonus valittava pudotusvalikosta</li>
+  <li>Kierrätys 30 x talletus ja bonus, aikaa 30 vrk</li>
+  <li>Ilmaiskierrokset peliin Bigger Bass Splash (0,10 € / kierros), voimassa 7 vrk</li>
+  <li>Ilmaiskierrosten voitot kierrätettävä 30x</li>
+</ul>
+`.trim(),
+  showNoReview: false,
+};
+
 /** Hand-written reviews, keyed by slug. */
 export const MANUAL_REVIEWS: Readonly<Record<string, CasinoReview>> = {
+  "royal-rook": ROYAL_ROOK,
   smasha: SMASHA,
   betpanda: BETPANDA,
   kirpee: KIRPEE,
@@ -1133,6 +1289,12 @@ export interface ManualReviewHead {
 }
 
 export const MANUAL_REVIEW_HEADS: Readonly<Record<string, ManualReviewHead>> = {
+  "royal-rook": {
+    title: "Royal Rook arvostelu – 350 % jopa 2 000 € + 1 000 IK",
+    description:
+      "Royal Rook antaa kolmelta talletukselta 350 % jopa 2 000 € ja 1 000 ilmaiskierrosta. " +
+      "MGA-lisenssi, voitot verovapaita. Kierrätys 30x — lue ehdot ja laskelmat.",
+  },
   smasha: {
     title: "Smasha Casino arvostelu – 15 % cashback, 1x kierrätys",
     description:
