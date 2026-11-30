@@ -801,6 +801,10 @@ Big Bass Splash -kierrokset, sama 35-kertainen kierrätys — on tarjolla myös
 <a href="/casino/betbay/">Betbay-kasinolla</a>, joka toimii Maltan MGA-lisenssillä. Siellä voitot
 ovat verovapaita. Jos valitset näiden kahden väliltä, tarjous on identtinen ja lisenssi on ainoa
 ero, joka näkyy kukkarossa.</p>
+<p>Lisäksi <a href="/casino/neonstakes/">NeonStakes</a> toimii <strong>samalla yhtiöllä ja samalla
+lisenssinumerolla kuin Lunaloots</strong> (Green Champions Leader SRL, ALSI-202502014-FI1), mutta
+tarjoaa suuremman paketin: 350 % jopa 2 000 € ja 1 000 ilmaiskierrosta, kierrätys 30x. Saman
+operaattorin brändeistä NeonStakesin tarjous on siis parempi.</p>
 
 <h2>Yhteenveto</h2>
 <p>Lunaloots on tämän vertailun suurin bonus ja samalla sen kallein kierrätys. Paketti on
@@ -1235,6 +1239,10 @@ vertailussa</a>.</p>
 <strong>täsmälleen samalla lisenssillä ja samalla yhtiöllä</strong> (MGA/B2C/233/2013, L.C.S
 Limited). Kyse on saman operaattorin kahdesta brändistä, eivätkä niiden tarjoukset ole toisistaan
 riippumattomia. Royal Rookin paketti on näistä kahdesta suurempi ja kierrätykseltään kevyempi.</p>
+<p><a href="/casino/neonstakes/">NeonStakes</a> puolestaan tarjoaa <strong>täsmälleen tämän saman
+paketin</strong> (350 % jopa 2 000 €, sama 30x kierrätys) mutta Anjouanin lisenssillä, jolloin
+voitot ovat Suomessa veronalaisia. Royal Rook on siis näistä kahdesta suomalaiselle pelaajalle
+selvästi edullisempi vaihtoehto, vaikka tarjous on sama.</p>
 
 <h2>Yhteenveto</h2>
 <p>Royal Rook yhdistää kaksi asiaa, jotka harvoin esiintyvät yhdessä: ETA-lisenssin ja
@@ -1261,8 +1269,162 @@ tapa aloittaa.</p>
   showNoReview: false,
 };
 
+/**
+ * NeonStakes Casino — reviewed 2026-11-30.
+ *
+ * Source: NeonStakes' own Finnish welcome-package page with its 15 numbered
+ * terms, plus the site footer.
+ *
+ * FOURTH BRAND IN ONE FAMILY, and the clearest case yet. Four reviewed casinos
+ * run the same platform in two operator pairs, each pair sharing a licence
+ * NUMBER, each pair offering the same two packages:
+ *
+ *   Green Champions Leader SRL (3-102-917157), Anjouan ALSI-202502014-FI1
+ *     Lunaloots    225 % / 1 500 € / 500 IK   @35x
+ *     NeonStakes   350 % / 2 000 € / 1 000 IK @30x
+ *   L.C.S Limited (C-64070), MGA/B2C/233/2013
+ *     Betbay       225 % / 1 500 € / 500 IK   @35x
+ *     Royal Rook   350 % / 2 000 € / 1 000 IK @30x
+ *
+ * So NeonStakes' terms are word for word Royal Rook's. The ONLY material
+ * difference is the licence, and it runs against the reader: Anjouan means
+ * winnings are taxable income in Finland, MGA means they are not. The review
+ * states that plainly and links to Royal Rook, because a reader choosing
+ * between two identical offers should be told which one keeps their winnings.
+ * Writing it any other way would be selling, not reviewing.
+ *
+ * Cyprus trap again: Widoma Trading Co. Limited is the PAYMENT PROCESSOR, not
+ * the regulator, and must stay out of the licence field — "cyprus" is an EEA
+ * marker in license-tier.ts and would flip the badge to tax-free.
+ *
+ * Mechanics are not restated in full: they are identical to Royal Rook's and
+ * two near-identical long pages would be self-inflicted duplicate content.
+ */
+const NEONSTAKES: CasinoReview = {
+  slug: "neonstakes",
+  name: "NeonStakes Casino",
+  url: "/casino/neonstakes/",
+  ctaSlug: "neonstakes",
+  logoUrl: "/wp-content/uploads/neonstakes-logo.png",
+  logoAlt:
+    "NeonStakes Casino -logo: valkopinkki NeonStakes-käsinkirjoitusteksti violetilla taustalla",
+  ratingOverall: 4.5,
+  subRatings: [],
+  bonusText: "350 % jopa 2 000 € + 1 000 IK (1.–3. talletus)",
+  license: "Anjouan (ALSI-202502014-FI1)",
+  paymentMethods: [],
+  providers: ["Pragmatic Play"],
+  verdict:
+    "NeonStakesin tervetuliaispaketti on suuri: 350 % kolmelta talletukselta, enintään 2 000 € ja " +
+    "1 000 ilmaiskierrosta, kierrätys 30 x talletus ja bonus. Ehdot ovat kuitenkin sanasta sanaan " +
+    "samat kuin Royal Rookilla, joka toimii Maltan MGA-lisenssillä. NeonStakesin lisenssi on " +
+    "Anjouanin, joten voitot ovat Suomessa veronalaista tuloa. Kun tarjous on identtinen, " +
+    "ETA-lisensoitu vaihtoehto on suomalaiselle pelaajalle selvästi parempi.",
+  foundedYear: null,
+  minDeposit: "25 €",
+  support: { liveChat: true },
+  templateClaims: { registrationFree: false },
+  pros: [
+    "Suuri paketti: jopa 2 000 € ja 1 000 ilmaiskierrosta",
+    "Bonusta saa enemmän kuin tallettaa: 1 750 € talletuksia → 2 000 € bonusta",
+    "Kierrätys 30x on kevyempi kuin saman perheen 35x-paketeissa",
+    "Vähimmäistalletus 25 € per porras",
+  ],
+  cons: [
+    "Ei ETA-pelilisenssiä (Anjouan) — voitot ovat Suomessa veronalaista tuloa",
+    "Sama tarjous on saatavilla verovapaana Royal Rookilla",
+    "Kierrätys 30 x talletus JA bonus — ensimmäisestä portaasta 40 500 € panoksia",
+    "Ilmaiskierrokset vanhenevat 7 päivässä aktivoinnista",
+  ],
+  reviewHtml: `
+<p><strong>NeonStakes Casino</strong> tarjoaa kolmen talletuksen paketin, jota kasino markkinoi
+nimellä <strong>"350 % jopa 2 000 € ja 1 000 ilmaiskierrosta"</strong>. Paketti on suuri ja sen
+ehdot ovat kunnossa — mutta ennen kuin luet niitä, yksi asia kannattaa tietää.</p>
+
+<h2>Sama tarjous on tarjolla verovapaana</h2>
+<p>NeonStakesin bonusehdot ovat <strong>sanasta sanaan samat</strong> kuin
+<a href="/casino/royal-rook/">Royal Rookilla</a>: samat kolme porrasta, samat katot, sama 30x
+kierrätys, samat Bigger Bass Splash -kierrokset. Kyse on samasta alustasta.</p>
+<p>Ero on lisenssissä, ja se on suomalaiselle pelaajalle rahaa:</p>
+<table>
+  <thead><tr><th>Kasino</th><th>Lisenssi</th><th>Voitot Suomessa</th></tr></thead>
+  <tbody>
+    <tr><td>NeonStakes</td><td>Anjouan</td><td><strong>veronalaista tuloa</strong></td></tr>
+    <tr><td>Royal Rook</td><td>MGA (Malta)</td><td><strong>verovapaita</strong></td></tr>
+  </tbody>
+</table>
+<p>Kun tarjous on identtinen, lisenssi on ainoa ero joka näkyy kukkarossa — ja se voi olla satoja
+euroja. <strong>Suosittelemme tässä tilanteessa ETA-lisensoitua vaihtoehtoa.</strong></p>
+
+<h2>Paketin kolme porrasta</h2>
+<table>
+  <thead>
+    <tr><th>Talletus</th><th>Bonus</th><th>Enintään</th><th>Ilmaiskierroksia</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1. talletus</td><td>125 %</td><td>750 €</td><td>250</td></tr>
+    <tr><td>2. talletus</td><td>100 %</td><td>750 €</td><td>250</td></tr>
+    <tr><td>3. talletus</td><td>125 %</td><td>500 €</td><td>500</td></tr>
+    <tr><td><strong>Yhteensä</strong></td><td><strong>350 %</strong></td><td><strong>2 000 €</strong></td><td><strong>1 000</strong></td></tr>
+  </tbody>
+</table>
+<p>Vähimmäistalletus on 25 euroa jokaisessa portaassa, ja bonus valitaan talletuksen yhteydessä
+pudotusvalikosta. Koko 2 000 euron bonus edellyttää yhteensä <strong>1 750 euron</strong>
+talletuksia (600 € + 750 € + 400 €) — eli bonusta saa enemmän kuin tallettaa, mikä on alalla
+harvinaista.</p>
+
+<h2>Kierrätys lyhyesti</h2>
+<ul>
+  <li><strong>Kierrätys:</strong> 30 x sekä talletus että bonus — ensimmäisestä portaasta
+      (600 + 750) x 30 = <strong>40 500 €</strong> panoksia</li>
+  <li><strong>Aikaa:</strong> 30 vuorokautta bonuksen aktivoinnista</li>
+  <li><strong>Ilmaiskierrokset:</strong> peliin Bigger Bass Splash, kierroksen arvo 0,10 €
+      (1 000 kierrosta = 100 €), voimassa 7 vuorokautta aktivoinnista</li>
+  <li><strong>Ilmaiskierrosten voitot:</strong> kierrätys 30x</li>
+</ul>
+<p>Yksityiskohdat ovat samat kuin <a href="/casino/royal-rook/">Royal Rookin arvostelussa</a>, jossa
+ne on käyty läpi kokonaan. Ne pätevät tässä sellaisinaan.</p>
+
+<h2>Lisenssi ja verotus</h2>
+<p>NeonStakes on <strong>Green Champions Leader SRL:n</strong> omistama ja ylläpitämä
+(rekisterinumero 3-102-917157, kotipaikka San José, Costa Rica). Kasino toimii
+<strong>Anjouanin saaren hallituksen lisenssillä ALSI-202502014-FI1</strong> (Komorien liitto).</p>
+<p>Footerissa mainittu kyproslainen Widoma Trading Co. Limited on
+<strong>maksunvälittäjä, ei pelilisenssin myöntäjä</strong>. Pelilisenssi on siis Anjouanin, ei
+ETA-alueen, ja <strong>voitot ovat Suomessa veronalaista tuloa</strong>.</p>
+<p>Sama yhtiö ja sama lisenssinumero ovat käytössä myös
+<a href="/casino/lunaloots/">Lunaloots-kasinolla</a>, jonka paketti on pienempi (225 % jopa
+1 500 €) ja kierrätys raskaampi (35x). ETA-lisensoidut vaihtoehdot löydät
+<a href="/verovapaat-kasinot-2026-lista-vertailu-ja-valinnan-avaimet/">verovapaiden kasinoiden
+vertailusta</a>.</p>
+
+<h2>Yhteenveto</h2>
+<p>NeonStakes on iso ja ehdoiltaan selkeä paketti: 30-kertainen kierrätys on alan keskitasoa, ja
+se, että bonusta saa talletuksia enemmän, on aito etu. Ongelma ei ole tarjouksessa vaan siinä, että
+<strong>täsmälleen sama tarjous on saatavilla Maltan lisenssillä</strong>, jolloin voitot ovat
+verovapaita. Jos valitset näiden kahden väliltä, valinta on helppo. Jos pelaat NeonStakesilla
+muusta syystä, muista ilmoittaa voitot verotuksessa.</p>
+`.trim(),
+  bonusesHtml: `
+<p><strong>Tervetuliaispaketti (1.–3. talletus):</strong></p>
+<ul>
+  <li>1. talletus: 125 % enintään 750 € + 250 ilmaiskierrosta</li>
+  <li>2. talletus: 100 % enintään 750 € + 250 ilmaiskierrosta</li>
+  <li>3. talletus: 125 % enintään 500 € + 500 ilmaiskierrosta</li>
+  <li>Yhteensä 350 % / enintään 2 000 € + 1 000 ilmaiskierrosta</li>
+  <li>Vähimmäistalletus 25 € jokaisessa portaassa</li>
+  <li>Kierrätys 30 x talletus ja bonus, aikaa 30 vrk</li>
+  <li>Ilmaiskierrokset peliin Bigger Bass Splash (0,10 € / kierros), voimassa 7 vrk</li>
+  <li><strong>Huom:</strong> sama paketti on tarjolla ETA-lisenssillä Royal Rookilla, jolloin
+      voitot ovat verovapaita</li>
+</ul>
+`.trim(),
+  showNoReview: false,
+};
+
 /** Hand-written reviews, keyed by slug. */
 export const MANUAL_REVIEWS: Readonly<Record<string, CasinoReview>> = {
+  neonstakes: NEONSTAKES,
   "royal-rook": ROYAL_ROOK,
   smasha: SMASHA,
   betpanda: BETPANDA,
@@ -1289,6 +1451,12 @@ export interface ManualReviewHead {
 }
 
 export const MANUAL_REVIEW_HEADS: Readonly<Record<string, ManualReviewHead>> = {
+  neonstakes: {
+    title: "NeonStakes arvostelu – 350 % jopa 2 000 € + 1 000 IK",
+    description:
+      "NeonStakes antaa 350 % jopa 2 000 € ja 1 000 ilmaiskierrosta. Sama paketti on " +
+      "tarjolla verovapaana Royal Rookilla — vertaa lisenssit ja ehdot ennen talletusta.",
+  },
   "royal-rook": {
     title: "Royal Rook arvostelu – 350 % jopa 2 000 € + 1 000 IK",
     description:

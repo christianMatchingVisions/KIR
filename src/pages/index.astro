@@ -84,12 +84,23 @@ const anyBySlug = (slug: string): ToplistCasino | undefined =>
  * better of the pair on its own terms — 350 % to 2 000 € at 30x against 225 %
  * to 1 500 € at 35x. Betbay keeps its review and leads the top-10 list via
  * MANUAL_OVERFLOW_SLUGS, and each review links to the other. */
+/* NeonStakes added to the block 2026-11-30 at the owner's request; Tuhti makes
+ * way as the weakest of the five (Curaçao licence, and a cashback-only offer
+ * paid as bonus money at 10x inside 24 hours). It keeps its review and leads
+ * the top-10 list via MANUAL_OVERFLOW_SLUGS.
+ *
+ * NeonStakes sits LAST of the five on purpose. Its package is identical to
+ * Royal Rook's at rank 3 — same operator family, same terms word for word —
+ * but its Anjouan licence makes a Finnish player's winnings taxable where
+ * Royal Rook's MGA licence does not. Both cards carry the tax badge and both
+ * reviews say so, so a reader seeing the same offer twice is told which one
+ * keeps their winnings. */
 const TOP5_SLUGS = [
   "betpanda",
   "smasha",
   "royal-rook",
   "kirpee",
-  "tuhti",
+  "neonstakes",
 ];
 const topCasinos: ToplistCasino[] = TOP5_SLUGS.map((s) => anyBySlug(s)).filter(
   (c): c is ToplistCasino => c != null,
