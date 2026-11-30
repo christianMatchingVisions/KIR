@@ -441,6 +441,36 @@ function augmentFromReviews(
  */
 export const MANUAL_CASINOS: readonly ToplistCasino[] = [
   {
+    // Added 2026-11-30 at the owner's request. Source: NeonStakes' own Finnish
+    // welcome-package page with its 15 numbered terms, plus the site footer.
+    //
+    // FOURTH BRAND IN ONE FAMILY. Four of the casinos listed here run on the
+    // same platform, in two operator pairs, each pair sharing a licence NUMBER:
+    //
+    //   Green Champions Leader SRL, Anjouan ALSI-202502014-FI1
+    //     lunaloots    225 % / 1 500 EUR / 500 IK  @35x
+    //     neonstakes   350 % / 2 000 EUR / 1 000 IK @30x   <- this entry
+    //   L.C.S Limited, MGA/B2C/233/2013
+    //     betbay       225 % / 1 500 EUR / 500 IK  @35x
+    //     royal-rook   350 % / 2 000 EUR / 1 000 IK @30x
+    //
+    // NeonStakes' offer is therefore byte-identical to Royal Rook's; only the
+    // licence differs, and it differs in the direction that costs a Finnish
+    // player money (Anjouan = taxable, MGA = tax-free). The review says so
+    // outright and links across, because that is the one fact worth knowing.
+    name: "NeonStakes Casino",
+    slug: "neonstakes",
+    logoUrl: "/wp-content/uploads/neonstakes-logo.png",
+    logoAlt: "NeonStakes Casino -logo: valkopinkki NeonStakes-käsinkirjoitusteksti violetilla taustalla",
+    ctaSlug: "/go/neonstakes/",
+    rating: 4.5,
+    bonusText: "350 % jopa 2 000 € + 1 000 IK (1.–3. talletus)",
+    noDeposit: "",
+    wagering: "30x",
+    license: "Anjouan (ALSI-202502014-FI1)",
+    bannerText: null,
+  },
+  {
     // Added 2026-11-30 at the owner's request. Source: Royal Rook's own Finnish
     // welcome-package page with its 15 numbered terms, plus the site footer.
     //
