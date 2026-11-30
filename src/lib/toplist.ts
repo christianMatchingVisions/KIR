@@ -441,6 +441,31 @@ function augmentFromReviews(
  */
 export const MANUAL_CASINOS: readonly ToplistCasino[] = [
   {
+    // Added 2026-11-30 at the owner's request. Source: Royal Rook's own Finnish
+    // welcome-package page with its 15 numbered terms, plus the site footer.
+    //
+    // SISTER SITE OF BETBAY — same licence NUMBER, not just the same regulator:
+    // MGA/B2C/233/2013 issued to L.C.S Limited, C-64070, at the same Ta' Xbiex
+    // address, and even the same affiliate network and tracking id
+    // (c24partners, bta=39541). The offers differ though, and Royal Rook's is
+    // the better one: 350 % to 2 000 € with 30x wagering against Betbay's
+    // 225 % to 1 500 € at 35x. Both reviews cross-link so a reader comparing
+    // them is told they are the same operator.
+    //
+    // Malta is in the EEA, so license-tier.ts marks the winnings tax-free.
+    name: "Royal Rook",
+    slug: "royal-rook",
+    logoUrl: "/wp-content/uploads/royal-rook-logo.jpg",
+    logoAlt: "Royal Rook -logo: punainen R-kirjain kruunulla ja valkoinen ROYAL ROOK -teksti",
+    ctaSlug: "/go/royal-rook/",
+    rating: 4.5,
+    bonusText: "350 % jopa 2 000 € + 1 000 IK (1.–3. talletus)",
+    noDeposit: "",
+    wagering: "30x",
+    license: "MGA (Malta) – MGA/B2C/233/2013",
+    bannerText: null,
+  },
+  {
     // Added 2026-11-30 at the owner's request. Source: Smasha's own weekly
     // cashback page and site footer.
     //
