@@ -71,12 +71,18 @@ const anyBySlug = (slug: string): ToplistCasino | undefined =>
  * the list below instead — its licence is not stated anywhere in the material
  * the owner supplied, so we cannot tell a reader how its winnings are taxed.
  * Reorder freely; nothing else depends on this list. */
+/* Smasha added 2026-11-30 at the owner's request. The block holds five, so one
+ * brand had to leave it: Lunaloots goes, because its Anjouan licence makes a
+ * Finnish player's winnings taxable while Smasha's MGA licence makes them
+ * tax-free — the one difference between these brands that is worth real money.
+ * Lunaloots is not lost: MANUAL_OVERFLOW_SLUGS below picks up every manual
+ * brand the top five did not take and fronts the top-10 list with it. */
 const TOP5_SLUGS = [
   "betpanda",
+  "smasha",
   "betbay",
   "kirpee",
   "tuhti",
-  "lunaloots",
 ];
 const topCasinos: ToplistCasino[] = TOP5_SLUGS.map((s) => anyBySlug(s)).filter(
   (c): c is ToplistCasino => c != null,

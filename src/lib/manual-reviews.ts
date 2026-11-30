@@ -960,8 +960,155 @@ Anjouanin lisenssillä toimivaan versioon, verovapaus tekee valinnasta selvän.<
   showNoReview: false,
 };
 
+/**
+ * Smasha Casino — reviewed 2026-11-30.
+ *
+ * Source: Smasha's own "Up to 15% cashback every week" promotion page with its
+ * 17 numbered terms, plus the site footer. No welcome bonus was supplied, so
+ * the review covers the cashback only and says nothing about a deposit offer.
+ *
+ * LICENCE: Ludaro Limited (Malta, reg. C112810) holds MGA/B2C/1118/2025, issued
+ * 29 January 2026 for Type 1 and Type 2 gaming. Malta is in the EEA →
+ * license-tier.ts marks it tax-free, which is the most valuable thing this
+ * brand offers a Finnish player and leads the pros list.
+ *
+ * THE HEADLINE RATE IS NOT THE DEFAULT RATE. "Up to 15%" is the banner, but
+ * term 8 ties the rate to loyalty rank: 10% for Silver and Gold, 15% for
+ * Platinum and Diamond. No rate is stated anywhere for a player who is not in
+ * the programme, and the worked example on the promo page (€800 net loss →
+ * €120) quietly uses the 15% top rate. The review states the ladder and says
+ * plainly that the base rate is unpublished, rather than repeating "15%".
+ *
+ * Term 12 is the other one worth surfacing: the net loss is measured across
+ * ALL casino games, while the payout is calculated on slots only. The
+ * operator's own example — lose €500 on slots, win €1,000 on blackjack, get
+ * nothing — is reproduced because it is the clearest statement of a condition
+ * most readers would otherwise miss.
+ */
+const SMASHA: CasinoReview = {
+  slug: "smasha",
+  name: "Smasha Casino",
+  url: "/casino/smasha/",
+  ctaSlug: "smasha",
+  logoUrl: "/wp-content/uploads/smasha-logo.png",
+  logoAlt: "Smasha Casino -logo: valkosininen SMASHA-teksti 3D-kirjaimin",
+  ratingOverall: 4.5,
+  subRatings: [],
+  bonusText: "Viikoittainen cashback jopa 15 % slottitappioista",
+  license: "MGA (Malta) – MGA/B2C/1118/2025",
+  paymentMethods: [],
+  providers: [],
+  verdict:
+    "Smashan vahvuus on Maltan MGA-lisenssi: voitot ovat suomalaiselle pelaajalle verovapaita. " +
+    "Kampanjapuolella on viikoittainen cashback, jonka paras piirre on poikkeuksellisen matala " +
+    "1x kierrätys — palautus on käytännössä lähes rahaa. Kaksi ehtoa kannattaa lukea tarkkaan: " +
+    "luvattu 15 % on VIP-tasojen prosentti, ei kaikkien, ja nettotappio lasketaan kaikista " +
+    "peleistä mutta palautus maksetaan vain kolikkopelien tappioista.",
+  foundedYear: null,
+  minDeposit: null,
+  support: { liveChat: true },
+  templateClaims: { registrationFree: false },
+  pros: [
+    "MGA-lisenssi Maltalta — voitot verovapaita suomalaispelaajalle",
+    "Cashbackin kierrätys vain 1x, alan matalimpia",
+    "Cashback maksetaan joka viikko, ei kerran kuussa",
+    "Viikkokatto 5 000 € on poikkeuksellisen korkea",
+  ],
+  cons: [
+    "Luvattu 15 % koskee vain Platinum- ja Diamond-tasoa; perustasoa ei kerrota",
+    "Nettotappio lasketaan kaikista peleistä, palautus vain kolikkopeleistä",
+    "Cashback on lunastettava itse lauantaisin — muuten se raukeaa 7 päivässä",
+    "Markkinointiluvan on oltava päällä, muuten cashbackia ei kerry",
+  ],
+  reviewHtml: `
+<p><strong>Smasha Casino</strong> on Maltan MGA-lisenssillä toimiva kasino, jonka pääkampanja on
+<strong>viikoittainen cashback</strong>: osa viikon kolikkopelitappioista palautuu bonuksena, jonka
+kierrätys on vain yksinkertainen. Alla kampanjan ehdot sellaisina kuin kasino ne itse julkaisee —
+sekä kaksi kohtaa, jotka banneri jättää kertomatta.</p>
+
+<h2>Cashback lyhyesti</h2>
+<ul>
+  <li><strong>Palautus:</strong> jopa 15 % viikon nettotappioista kolikkopeleissä</li>
+  <li><strong>Jakso:</strong> lauantaista lauantaihin klo 11.00 UTC</li>
+  <li><strong>Kierrätys:</strong> <strong>1x</strong> — alan matalimpia</li>
+  <li><strong>Kierrätysaika:</strong> 7 vuorokautta, vain Bonus Games -välilehden peleissä</li>
+  <li><strong>Viikkokatto:</strong> 5 000 € tiliä kohden</li>
+  <li><strong>Lunastus:</strong> itse, lauantaisin Bonuses-välilehdeltä</li>
+</ul>
+<p>Kasinon oma esimerkki: <strong>800 euron nettotappiosta palautuu 120 euroa</strong>.</p>
+
+<h2>"Jopa 15 %" tarkoittaa VIP-tasoa</h2>
+<p>Banneri lupaa 15 prosenttia, mutta ehtojen kohta 8 sitoo prosentin kanta-asiakastasoon:</p>
+<table>
+  <thead><tr><th>Taso</th><th>Cashback</th></tr></thead>
+  <tbody>
+    <tr><td>Silver ja Gold</td><td>10 %</td></tr>
+    <tr><td>Platinum ja Diamond</td><td><strong>15 %</strong></td></tr>
+    <tr><td>Ei kanta-asiakasohjelmassa</td><td><em>ei kerrota</em></td></tr>
+  </tbody>
+</table>
+<p>Ehdoissa ei sanota missään, paljonko palautusta saa pelaaja, joka ei ole kanta-asiakasohjelmassa
+— vain että ohjelmaan kuuluvat saavat "korotetun" prosentin. Myös kampanjasivun esimerkki
+(800 € → 120 €) laskee 15 prosentilla eli ylimmällä tasolla. <strong>Uuden pelaajan kannattaa siis
+olettaa pienempää palautusta kuin banneri lupaa</strong> ja tarkistaa oma prosenttinsa kasinolta.</p>
+
+<h2>Tappio lasketaan kaikista peleistä — palautus vain kolikkopeleistä</h2>
+<p>Tämä on kampanjan kiperin ehto (kohta 12). Cashback maksetaan ainoastaan kolikkopelien
+tappioista, mutta <strong>oikeus cashbackiin edellyttää, että koko pelitili on viikon lopussa
+tappiolla</strong> — kaikki pelit mukaan lukien.</p>
+<p>Kasinon oma esimerkki: pelaaja tallettaa 500 €, häviää 500 € kolikkopeleissä mutta voittaa
+1 000 € blackjackissa. <strong>Cashbackia ei makseta lainkaan</strong>, vaikka slottitappio on
+todellinen. Pöytäpelit, live-kasino ja jackpot-pelit eivät kerrytä palautusta, mutta ne vaikuttavat
+siihen, saako palautusta ollenkaan.</p>
+
+<h2>Muut ehdot</h2>
+<ul>
+  <li><strong>Markkinointilupa on oltava päällä</strong>, muuten cashbackia ei kerry</li>
+  <li><strong>Lunastus on pelaajan vastuulla:</strong> kirjaudu lauantaina ja lunasta
+      Bonuses-välilehdeltä. Lunastamaton cashback <strong>raukeaa 7 vuorokaudessa</strong>.</li>
+  <li>Ilmaiskierroksilla, bonusrahalla tai aiemmalla cashbackilla pelatut tappiot eivät kerrytä</li>
+  <li>Cashback maksetaan vain aktiivisille tileille, ja tilillä on oltava tehty talletus</li>
+  <li>Kasino pidättää oikeuden muuttaa tai lopettaa kampanjan ilman ennakkoilmoitusta</li>
+</ul>
+
+<h2>Lisenssi ja verotus</h2>
+<p>Smashaa operoi <strong>Ludaro Limited</strong>, Maltalle rekisteröity yhtiö (yritystunnus
+C112810, osoite Floriana, Malta). Yhtiöllä on <strong>Maltan peliviranomaisen lisenssi
+MGA/B2C/1118/2025</strong>, myönnetty 29.1.2026 Type 1- ja Type 2 -pelipalveluille.</p>
+<p>Malta kuuluu ETA-alueeseen, joten <strong>voitot ovat suomalaiselle pelaajalle
+verovapaita</strong>. Tämä on Smashan arvokkain ominaisuus: moni näyttävämpiä bonuksia tarjoava
+kasino toimii Curaçaon tai Anjouanin lisenssillä, jolloin voitoista maksetaan Suomessa veroa.
+Vertaa muita ETA-lisensoituja vaihtoehtoja
+<a href="/verovapaat-kasinot-2026-lista-vertailu-ja-valinnan-avaimet/">verovapaiden kasinoiden
+listalta</a>.</p>
+
+<h2>Yhteenveto</h2>
+<p>Smashan cashback on rakenteeltaan alan parhaasta päästä yhdestä syystä: <strong>1x
+kierrätys</strong>. Useimmilla kasinoilla palautus tulee bonuksena, jota on kierrätettävä
+10-kertaisesti vuorokaudessa; täällä palautus on käytännössä lähes rahaa, ja aikaa on viikko.
+Myös 5 000 euron viikkokatto on poikkeuksellisen korkea. Varaukset koskevat markkinointia: luvattu
+15 % on VIP-tasojen prosentti eikä perustasoa kerrota, ja nettotappio mitataan kaikista peleistä
+vaikka palautus maksetaan vain kolikkopeleistä. Lisenssi on silti ratkaiseva etu — MGA tarkoittaa
+verovapaita voittoja, mikä on useimmille pelaajille enemmän rahaa kuin yksikään cashback-prosentti.</p>
+`.trim(),
+  bonusesHtml: `
+<p><strong>Viikoittainen cashback:</strong></p>
+<ul>
+  <li>Jopa 15 % nettotappioista kolikkopeleissä (10 % Silver/Gold, 15 % Platinum/Diamond)</li>
+  <li>Jakso lauantaista lauantaihin klo 11.00 UTC</li>
+  <li>Kierrätys vain 1x, aikaa 7 vuorokautta, Bonus Games -välilehden peleissä</li>
+  <li>Viikkokatto 5 000 € tiliä kohden</li>
+  <li>Lunastettava itse lauantaisin; raukeaa 7 päivässä</li>
+  <li>Vain kolikkopelit kerryttävät; pöytäpelit, live-kasino ja jackpotit eivät</li>
+  <li>Edellyttää, että koko pelitili on viikon lopussa tappiolla</li>
+</ul>
+`.trim(),
+  showNoReview: false,
+};
+
 /** Hand-written reviews, keyed by slug. */
 export const MANUAL_REVIEWS: Readonly<Record<string, CasinoReview>> = {
+  smasha: SMASHA,
   betpanda: BETPANDA,
   kirpee: KIRPEE,
   tuhti: TUHTI,
@@ -986,6 +1133,12 @@ export interface ManualReviewHead {
 }
 
 export const MANUAL_REVIEW_HEADS: Readonly<Record<string, ManualReviewHead>> = {
+  smasha: {
+    title: "Smasha Casino arvostelu – 15 % cashback, 1x kierrätys",
+    description:
+      "Smasha Casino: viikoittainen cashback jopa 15 % slottitappioista ja vain 1x " +
+      "kierrätys. MGA-lisenssi, voitot verovapaita. Lue ehdot ja VIP-tasojen vaikutus.",
+  },
   betpanda: {
     title: "Betpanda arvostelu – 100 % bonus ja 40x kierrätys",
     description:
