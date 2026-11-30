@@ -441,6 +441,33 @@ function augmentFromReviews(
  */
 export const MANUAL_CASINOS: readonly ToplistCasino[] = [
   {
+    // Added 2026-11-30 at the owner's request. Source: Smasha's own weekly
+    // cashback page and site footer.
+    //
+    // LICENCE: Ludaro Limited (Malta, reg. C112810), MGA/B2C/1118/2025 issued
+    // 29 January 2026 for Type 1 and Type 2 services. Malta is in the EEA, so
+    // license-tier.ts marks the winnings tax-free — the strongest fact this
+    // brand has for a Finnish reader, and the reason it goes near the top.
+    //
+    // BONUS TEXT says "jopa 15 %" because that is what the operator promises,
+    // but the terms make the rate depend on loyalty rank (10 % Silver/Gold,
+    // 15 % Platinum/Diamond) and never state the rate for a player outside the
+    // programme. The review spells that out; a card has no room for it.
+    // `wagering` is the cashback's own 1x, which is genuinely low — there is
+    // no deposit bonus in the supplied material to quote instead.
+    name: "Smasha Casino",
+    slug: "smasha",
+    logoUrl: "/wp-content/uploads/smasha-logo.png",
+    logoAlt: "Smasha Casino -logo: valkosininen SMASHA-teksti 3D-kirjaimin",
+    ctaSlug: "/go/smasha/",
+    rating: 4.5,
+    bonusText: "Viikoittainen cashback jopa 15 % slottitappioista",
+    noDeposit: "",
+    wagering: "1x",
+    license: "MGA (Malta) – MGA/B2C/1118/2025",
+    bannerText: null,
+  },
+  {
     // Added 2026-10-21 at the owner's request. Source: Betbay's own welcome
     // package page, its 29-point bonus terms and the site footer.
     //
