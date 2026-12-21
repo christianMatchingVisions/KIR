@@ -183,6 +183,22 @@ export const SEO_OVERRIDES: Readonly<Record<string, SeoOverride>> = {
     description:
       "Luotettavat ja turvalliset nettikasinot 2026: lisensoidut kasinot vertailussa. Lue arvostelut, vertaa bonuksia ja kotiutusnopeuksia.",
   },
+  /* Finnish licensing reform — FACTUAL FIX, 2026-12-21. The page was written in
+   * July 2024 against the original bill and says the market opens in 2026.
+   * Parliament changed the timetable: act passed Dec 2025, signed Jan 2026,
+   * licence applications open since 1 March 2026, and licensed operators may
+   * only begin trading on 1 JULY 2027. The body is corrected in
+   * stale-years.ts; this is the head half of the same fix.
+   *
+   * The slug keeps "2026" — it is the indexed URL and renaming it would trade a
+   * ranking page (position ~5 in Finland, 7 % CTR in December) for a redirect. */
+  "/suomi-siirtyy-rahapelien-lisenssijarjestelmaan-2026-miten-se-muuttaa-pelaamista-ja-mainontaa/": {
+    title: "Rahapelien lisenssijärjestelmä 2027 – mikä Suomessa muuttuu",
+    description:
+      "Suomen rahapelimarkkina avautuu 1.7.2027: lisensoidut yhtiöt korvaavat Veikkauksen " +
+      "monopolin. Lue mitä uudistus tarkoittaa pelaajalle, verotukselle ja mainonnalle.",
+  },
+
   // Bumped to 2027 on 2026-12-21: the body prose still said 2025 and is fixed
   // in stale-years.ts, so head and body now agree. A "best of" listing is
   // refreshed continuously, and in late December the next year is the one a
