@@ -95,12 +95,18 @@ const anyBySlug = (slug: string): ToplistCasino | undefined =>
  * Royal Rook's MGA licence does not. Both cards carry the tax badge and both
  * reviews say so, so a reader seeing the same offer twice is told which one
  * keeps their winnings. */
+/* Betpanda moved off rank 1 on 2026-12-21 at the owner's request ("move it to
+ * another position"). It goes LAST of the five rather than out of the block,
+ * which is the smallest change that honours that: nobody else is displaced.
+ * It is also the defensible slot — Betpanda's Costa Rica registration means a
+ * Finnish player's winnings are taxable, while three of the four brands now
+ * above it are EEA-licensed and tax-free. Say the word for a different rank. */
 const TOP5_SLUGS = [
-  "betpanda",
   "smasha",
   "royal-rook",
   "kirpee",
   "neonstakes",
+  "betpanda",
 ];
 const topCasinos: ToplistCasino[] = TOP5_SLUGS.map((s) => anyBySlug(s)).filter(
   (c): c is ToplistCasino => c != null,

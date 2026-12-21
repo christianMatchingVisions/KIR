@@ -1,0 +1,171 @@
+---
+// @custom — hand-written article; converters/scrapers must not overwrite it.
+//
+// /frozen-legions-arvostelu/ — slot review, written in-repo (2026-12-16), not
+// synced from WordPress. Metadata lives in src/lib/manual-articles.ts, which
+// also lists it on the /oppaat/ hub.
+//
+// NET-NEW URL: there is no preserved registry head, so ArticlePage forwards a
+// clean head (description, self-canonical, Article + OG JSON-LD) to BaseLayout.
+//
+// SOURCES AND COPYRIGHT: the specifications below (RTP, layout, max win, bet
+// range, feature names, bonus-buy prices, release date) were supplied by the
+// owner from bigwinboard.com's spec listing. Bigwinboard's own terms forbid
+// reproducing or paraphrasing their text, including by AI, so NONE of their
+// prose, structure or editorial reasoning is reused here: the facts are facts
+// about the game, the writing and the analysis are ours. Their 6/10 score is
+// quoted once as an attributed third-party fact, which is what it is.
+//
+// WHAT IS DELIBERATELY NOT CLAIMED: hit frequency is not stated by the source,
+// so it is absent rather than estimated. The 21.12.2026 release date is in the
+// future at the time of writing and the text says so instead of implying the
+// game is already playable everywhere.
+//
+// COMPLIANCE: original text; no first-hand "we played / tested" claims
+// (scrubFirstHandClaims runs anyway); no affiliate links in the prose; 18+ /
+// Peluuri reminder at the end; affiliate disclosure comes from the layout.
+import ArticlePage from "../../layouts/ArticlePage.astro";
+import { scrubFirstHandClaims, ensureSponsored } from "../../lib/content";
+import { articleAuthorJsonLd } from "../../lib/related";
+import { buildFaqLd } from "../../lib/faq-schema";
+import { getManualArticle } from "../../lib/manual-articles";
+
+const SITE_ORIGIN = "https://kasinotilmanrekisteroitymista.com";
+const article = getManualArticle("frozen-legions-arvostelu");
+const seoPath = `/${article.slug}/`;
+const canonical = `${SITE_ORIGIN}${seoPath}`;
+
+const body = `
+<p><strong>Frozen Legions</strong> on GoodTimes Studiosin kolikkopeli, joka on kehitetty yhteistyössä <a href="/hacksaw-gaming/">Hacksaw Gamingin</a> kanssa. Teemana on jäätynyt valtakunta luurankosotureineen, mutta pelillisesti kyse on yhdestä asiasta: <strong>kävelevistä villeistä, jotka kasvattavat kerrointaan joka askeleella</strong>. Käymme läpi pelin tiedot, mekaniikat ja bonusostojen hinnat — sekä yhden kohdan, joka suomalaisen pelaajan kannattaa tarkistaa ennen pelaamista.</p>
+
+<h2>Pelin perustiedot</h2>
+<table>
+  <thead><tr><th>Ominaisuus</th><th>Tieto</th></tr></thead>
+  <tbody>
+    <tr><td>Pelinvalmistaja</td><td>GoodTimes Studios (yhteistyössä Hacksaw Gaming)</td></tr>
+    <tr><td>Julkaisu</td><td>21.12.2026</td></tr>
+    <tr><td>Pelialue</td><td>5 × 5, 19 voittolinjaa</td></tr>
+    <tr><td>RTP</td><td><strong>96,29 %</strong> – kasinolla voi olla käytössä myös 94 %</td></tr>
+    <tr><td>Volatiliteetti</td><td>Korkea</td></tr>
+    <tr><td>Maksimivoitto</td><td>10 000 × panos</td></tr>
+    <tr><td>Panokset</td><td>0,10–100 €</td></tr>
+    <tr><td>Bonusostot</td><td>3×, 50×, 100×, 200×, 300× ja 2 500× panos</td></tr>
+  </tbody>
+</table>
+
+<h2>Tarkista RTP-versio ennen kuin pelaat</h2>
+<p>Tämä on pelin tärkein yksittäinen tieto. Frozen Legionsista on olemassa <strong>kaksi palautusprosenttia</strong>: oletusarvoinen 96,29 % ja selvästi heikompi <strong>94 %</strong>. Kasino valitsee, kumman version se ottaa käyttöön, eikä valintaa aina kerrota näkyvästi.</p>
+<p>Ero kuulostaa pieneltä mutta ei ole sitä. Teoreettisesti 2,29 prosenttiyksikköä tarkoittaa, että tuhannen euron panostuksella heikompi versio palauttaa keskimäärin noin 23 euroa vähemmän — ja korkean volatiliteetin pelissä panostusta kertyy nopeasti. RTP löytyy yleensä pelin omasta info- tai sääntövalikosta. Jos siellä lukee 94 %, sama peli maksaa paremmin jollakin toisella kasinolla. Aihetta käsitellään tarkemmin <a href="/kolikkopelien-eri-rtp-vaihtoehdot/">RTP-versioita koskevassa oppaassamme</a>.</p>
+
+<h2>Wild Walker – pelin ydinmekaniikka</h2>
+<p>Lähes kaikki pelissä rakentuu <strong>Wild Walker</strong> -symbolin ympärille. Kun sellainen ilmestyy pelialueelle, se korvaa tavalliset symbolit ja käynnistää uudelleenkierrosten sarjan. Jokaisen kierroksen jälkeen villi <strong>siirtyy yhden rullan vasemmalle</strong> ja sen <strong>kerroin kasvaa yhdellä</strong>. Sarja jatkuu, kunnes symboli poistuu vasemmanpuoleisimmalta rullalta.</p>
+<p>Kolme yksityiskohtaa tekee mekaniikasta kiinnostavan:</p>
+<ul>
+  <li><strong>Aloituskerroin vaihtelee 1×:n ja 100×:n välillä.</strong> Kävelymatka on enintään viisi rullaa, joten lähtöarvo ratkaisee enemmän kuin askelten määrä.</li>
+  <li><strong>Kertoimet lasketaan yhteen.</strong> Jos samalle voittolinjalle osuu useampi Wild Walker, niiden kertoimet summataan ennen voiton laskemista.</li>
+  <li><strong>Sarjaan voi liittyä uusia villejä kesken kaiken</strong>, mikä pidentää kierrosta.</li>
+</ul>
+<p><strong>Giant Wild Walker</strong> toimii samalla tavalla, mutta on kolmen ruudun korkuinen. Se ehtii siis osua useampaan voittolinjaan kerralla, mikä yhdessä yhteenlaskettavien kertoimien kanssa selittää, mistä pelin suurimmat voitot syntyvät.</p>
+<p>Jos pelialueelle osuu <strong>tasan kaksi scatteria</strong>, peli lukitsee ne ja antaa yhden lisäkierroksen (<strong>Second Chance Spin</strong>), jolla bonus voi vielä laueta.</p>
+
+<h2>Kaksi bonuspeliä — ja mitä niistä puuttuu</h2>
+<p>Kolme scatteria käynnistää bonuksen, joita on kaksi versiota:</p>
+<ul>
+  <li><strong>Call of the Frozen:</strong> 10 ilmaiskierrosta. Giant Wild Walkerien todennäköisyys on tavallista suurempi, ja ensimmäisellä kierroksella on taattu vähintään yksi tavallinen Wild Walker.</li>
+  <li><strong>Giant Walkers Invasion:</strong> rakenne on sama, mutta taattuna on <strong>Giant</strong> Wild Walker tavallisen sijaan.</li>
+</ul>
+<p>Molemmista puuttuu <strong>uudelleenkäynnistys (retrigger)</strong>: kymmenen kierrosta on kymmenen kierrosta. Pituutta syntyy vain Wild Walker -sarjojen tuottamista uudelleenkierroksista. Käytännössä bonukset eroavat toisistaan lähinnä aloitustilanteeltaan, eivät rakenteeltaan.</p>
+<p>Näiden lisäksi pelissä on <strong>Max Win Wheel</strong>: oman laukaisusymbolinsa osuessa pyörä jakaa yhden kymmenestä palkinnosta, jotka ovat 5×:n ja <strong>10 000×:n</strong> välillä. Se on pelin ainoa suora reitti maksimivoittoon.</p>
+
+<h2>Bonusostot: 3×:stä 2 500×:ään</h2>
+<p>Bonusostojen valikoima on poikkeuksellisen laaja. Hinnat ovat kerrannaisia panoksesta:</p>
+<table>
+  <thead><tr><th>Osto</th><th>Hinta</th><th>Mitä saa</th></tr></thead>
+  <tbody>
+    <tr><td>BonusHunt</td><td>3 ×</td><td>Parannettu mahdollisuus laukaista bonus</td></tr>
+    <tr><td>Wild Walker -kierrokset</td><td>50 ×</td><td>Taattu Wild Walker</td></tr>
+    <tr><td>Bonus</td><td>100 ×</td><td>Suora pääsy bonukseen</td></tr>
+    <tr><td>Bonus (parempi)</td><td>200 ×</td><td>Suora pääsy bonukseen</td></tr>
+    <tr><td>Loot Box</td><td>300 ×</td><td>Satunnainen ominaisuus</td></tr>
+    <tr><td>Super Loot Box</td><td><strong>2 500 ×</strong></td><td>Parannetut ilmaiskierrokset ja korkeammat aloituskertoimet</td></tr>
+  </tbody>
+</table>
+<p>Suhteuta viimeinen rivi euroihin: yhden euron panoksella <strong>Super Loot Box maksaa 2 500 euroa</strong>, ja pelin maksimivoitto on 10 000 × panos eli samalla panoksella 10 000 euroa. Osto on siis neljäsosa teoreettisesta maksimituotosta — eikä maksimivoitto ole todennäköinen lopputulos. Ostobonusten logiikkaa käsitellään <a href="/kolikkopelien-ostobonukset-hitti-vai-huti/">erillisessä artikkelissamme</a>.</p>
+
+<h2>Kenelle peli sopii</h2>
+<p>Korkea volatiliteetti ja 10 000 × maksimivoitto tarkoittavat samaa asiaa kahdesta suunnasta: pitkiä kuivia jaksoja ja harvoja suuria voittoja. Peli sopii pelaajalle, joka pelaa pienellä panoksella pitkään ja sietää vaihtelua. Jos haluat tasaisempaa pelattavaa, keskivolatiliteetin ruudukkopelit ovat parempi valinta — vaihtoehtoja löytyy <a href="/kasinopelit-netissa/">kasinopelien oppaastamme</a>.</p>
+<p>Vertailun vuoksi: alan arvostelusivusto Bigwinboard antoi pelille <strong>6/10</strong>. Visuaalinen toteutus saa kiitosta laajalti, mutta mekaniikka on tuttua kävelevien villien perinnettä eikä tuo lajityyppiin uutta.</p>
+
+<h2>Yhteenveto</h2>
+<p>Frozen Legions on huolellisesti tehty korkean volatiliteetin peli, jonka parhaat hetket syntyvät silloin, kun useampi Wild Walker liikkuu yhtä aikaa ja kertoimet lasketaan yhteen. Bonuspelit ovat keskenään samankaltaiset eikä uudelleenkäynnistystä ole, joten pelin kiinnostavuus nojaa perusruutuun ja Max Win Wheeliin.</p>
+<p>Ennen pelaamista kannattaa tarkistaa kaksi asiaa: <strong>kasinon käyttämä RTP-versio</strong> (96,29 % vai 94 %) ja se, ovatko bonusostot ylipäätään sallittuja — ne eivät ole käytettävissä kaikilla kasinoilla eivätkä kaikissa maissa.</p>
+
+<h2>Usein kysytyt kysymykset</h2>
+<h3>Mikä on Frozen Legions -pelin RTP?</h3>
+<p>Oletusarvoinen palautusprosentti on 96,29 %, mutta kasino voi käyttää myös 94 % versiota. Tarkista luku pelin omasta infovalikosta ennen pelaamista.</p>
+<h3>Mikä on pelin maksimivoitto?</h3>
+<p>Maksimivoitto on 10 000 kertaa panos. Se voidaan saavuttaa myös Max Win Wheel -pyörästä, jonka suurin palkinto on 10 000 ×.</p>
+<h3>Miten Wild Walker toimii?</h3>
+<p>Wild Walker korvaa tavalliset symbolit ja käynnistää uudelleenkierrokset. Se siirtyy joka kierroksella yhden rullan vasemmalle, ja sen kerroin kasvaa yhdellä joka askeleella. Aloituskerroin on 1×–100×, ja usean villin kertoimet lasketaan yhteen samalla voittolinjalla.</p>
+<h3>Voiko Frozen Legionsissa ostaa bonuksen?</h3>
+<p>Kyllä, jos kasino sallii sen. Vaihtoehtoja on kuusi: 3×, 50×, 100×, 200×, 300× ja 2 500× panos.</p>
+<h3>Onko peli korkean volatiliteetin peli?</h3>
+<p>On. Voitot ovat harvassa mutta mahdollisesti suuria, joten panoskoko kannattaa mitoittaa pelikassan mukaan.</p>
+
+<hr />
+<p><em>Pelaa vastuullisesti. Rahapelit on tarkoitettu vain täysi-ikäisille (18+). Jos pelaaminen alkaa huolestuttaa, apua saa maksutta <a href="https://www.peluuri.fi/" rel="noopener" target="_blank">Peluurista</a>. Lue myös <a href="/kuinka-pelaat-vastuullisesti/">vastuullisen pelaamisen oppaamme</a>.</em></p>
+`;
+
+const bodyHtml = ensureSponsored(scrubFirstHandClaims(body));
+
+const ogTags = [
+  `<meta property="og:type" content="article" />`,
+  `<meta property="og:title" content="${article.title}" />`,
+  `<meta property="og:description" content="${article.description}" />`,
+  `<meta property="og:url" content="${canonical}" />`,
+  `<meta property="og:image" content="${SITE_ORIGIN}/og/default.png" />`,
+  `<meta name="twitter:card" content="summary_large_image" />`,
+  `<meta name="twitter:title" content="${article.title}" />`,
+  `<meta name="twitter:description" content="${article.description}" />`,
+  `<meta name="twitter:image" content="${SITE_ORIGIN}/og/default.png" />`,
+];
+
+const faqLd = buildFaqLd(bodyHtml);
+const jsonLd = [
+  articleAuthorJsonLd({
+    title: article.title,
+    url: canonical,
+    datePublished: article.date,
+    dateModified: article.modified,
+  }),
+  ...(faqLd ? [faqLd] : []),
+  ...ogTags,
+];
+
+const breadcrumb = [
+  { label: "Etusivu", href: "/" },
+  { label: "Oppaat", href: "/oppaat/" },
+  { label: article.title, href: "" },
+];
+
+const relatedLinks = [
+  { label: "Vatica – Voice of Lost Souls arvostelu", href: "/vatica-voice-of-lost-souls-arvostelu/" },
+  { label: "Kolikkopelien RTP-versiot", href: "/kolikkopelien-eri-rtp-vaihtoehdot/" },
+  { label: "Ostobonukset – hitti vai huti?", href: "/kolikkopelien-ostobonukset-hitti-vai-huti/" },
+  { label: "Kasinopelit netissä", href: "/kasinopelit-netissa/" },
+];
+---
+
+<ArticlePage
+  seoPath={seoPath}
+  title={article.title}
+  bodyHtml={bodyHtml}
+  date={article.date}
+  modified={article.modified}
+  eyebrow="Kolikkopeliarvostelu"
+  breadcrumb={breadcrumb}
+  relatedLinks={relatedLinks}
+  description={article.description}
+  canonical={canonical}
+  jsonLd={jsonLd}
+/>

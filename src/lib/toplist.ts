@@ -326,7 +326,37 @@ export function getToplist(config: string, limit?: number): ToplistCasino[] {
       if (limit != null && out.length >= limit) return out;
     }
   }
-  return augmentFromReviews(config, out, limit);
+  return augmentFromReviews(config, pinManualCasinos(config, out), limit);
+}
+
+/* -------------------------------------------------------------------------- *
+ * Manual pins.                                                                *
+ *                                                                             *
+ * A brand in MANUAL_CASINOS is not in any captured rlaaf dump, and it carries *
+ * no parsed `paymentMethods`, so neither the dump nor augmentFromReviews() can *
+ * ever place it on a payment/category hub. Betpanda is a crypto casino whose  *
+ * bonus is capped in bitcoin, yet /kryptokasinot/ could not list it.          *
+ *                                                                             *
+ * This pins named manual brands to the front of a named config. Explicit by   *
+ * design: a regex over brand names would eventually put a casino on a hub it  *
+ * does not belong to, and a hub that lists the wrong brands is exactly the    *
+ * problem being fixed here.                                                   *
+ * -------------------------------------------------------------------------- */
+const MANUAL_PINNED_CONFIGS: Readonly<Record<string, readonly string[]>> = {
+  // Owner request 2026-12-21. Betpanda's welcome bonus is denominated in BTC
+  // and its deposits are crypto, so the crypto hub is where it belongs.
+  "search-two-krypto": ["betpanda"],
+};
+
+function pinManualCasinos(config: string, captured: ToplistCasino[]): ToplistCasino[] {
+  const slugs = MANUAL_PINNED_CONFIGS[config];
+  if (!slugs || slugs.length === 0) return captured;
+  const already = new Set(captured.map((c) => c.slug).filter(Boolean));
+  const pinned = slugs
+    .filter((s) => !already.has(s))
+    .map((s) => MANUAL_CASINOS.find((c) => c.slug === s))
+    .filter((c): c is ToplistCasino => c != null);
+  return pinned.length > 0 ? [...pinned, ...captured] : captured;
 }
 
 /* -------------------------------------------------------------------------- *
