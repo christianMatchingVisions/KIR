@@ -183,10 +183,14 @@ export const SEO_OVERRIDES: Readonly<Record<string, SeoOverride>> = {
     description:
       "Luotettavat ja turvalliset nettikasinot 2026: lisensoidut kasinot vertailussa. Lue arvostelut, vertaa bonuksia ja kotiutusnopeuksia.",
   },
+  // Bumped to 2027 on 2026-12-21: the body prose still said 2025 and is fixed
+  // in stale-years.ts, so head and body now agree. A "best of" listing is
+  // refreshed continuously, and in late December the next year is the one a
+  // searcher is looking for.
   "/kryptokasinot/": {
-    title: "Kryptokasinot 2026 – parhaat bitcoin- ja kryptokasinot",
+    title: "Kryptokasinot 2027 – parhaat bitcoin- ja kryptokasinot",
     description:
-      "Vertaa parhaita kryptokasinoita 2026: bitcoin, USDT ja muut. Nopeat kotiutukset, bonukset, lisenssit ja turvallisuus suomalaispelaajille.",
+      "Vertaa parhaita kryptokasinoita 2027: bitcoin, USDT ja muut. Nopeat kotiutukset, bonukset, lisenssit ja turvallisuus suomalaispelaajille.",
   },
   "/zimpler-pikakasinot/": {
     title: "Zimpler-pikakasinot 2026 – Pay N Play ja nopeat kotiutukset",

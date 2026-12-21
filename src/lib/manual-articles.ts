@@ -32,6 +32,16 @@ export const MANUAL_ARTICLES: readonly ManualArticle[] = [
     modified: "2026-09-16",
   },
   {
+    slug: "frozen-legions-arvostelu",
+    title: "Frozen Legions arvostelu: RTP, Wild Walker ja bonusostot",
+    description:
+      "Frozen Legions on GoodTimes Studiosin kolikkopeli: 96,29 % RTP, 10 000x maksimivoitto, kävelevät Wild Walker -villit ja bonusostot 3x–2 500x panos.",
+    excerpt:
+      "GoodTimes Studiosin talviteemainen peli, jossa kävelevät villit keräävät kertoimia liikkuessaan. RTP-versiot, bonuspelit, Max Win Wheel ja bonusostojen hinnat.",
+    date: "2026-12-16",
+    modified: "2026-12-16",
+  },
+  {
     slug: "kierratysvapaat-bonukset",
     title: "Kierrätysvapaat bonukset 2026 – kasinot ilman kierrätystä",
     description:

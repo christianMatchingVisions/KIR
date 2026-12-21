@@ -62,6 +62,7 @@ import {
 import { getSeoHead, fixScrapedJsonLdTypes } from "../lib/seo-head";
 import { normalizeInternalHtmlLinks } from "../lib/html-links";
 import { stripRetiredBrands } from "../lib/retired-brands";
+import { refreshStaleYears } from "../lib/stale-years";
 
 interface FragmentMeta {
   htmlAttrs?: string;
@@ -450,7 +451,14 @@ const moneyIntroDebranded = stripRetiredBrands(moneyIntroFinal);
  * AFTER ensureSponsored so affiliate /go/ links (skipped by the normaliser) are
  * untouched. Build-time + idempotent — durable across the daily WP re-sync. */
 articleBody = normalizeInternalHtmlLinks(articleBody);
-const moneyIntroNormalized = normalizeInternalHtmlLinks(moneyIntroDebranded);
+/* Stale "best of <year>" headings in PRESERVED prose (stale-years.ts).
+ * Explicit per-page replacements only — a blanket year-bumper would rewrite
+ * historical statements ("vuoden 2020 tulokas") into false ones. */
+articleBody = refreshStaleYears(articleBody, slug);
+const moneyIntroNormalized = refreshStaleYears(
+  normalizeInternalHtmlLinks(moneyIntroDebranded),
+  slug,
+);
 
 /* -------------------------------------------------------------------------- *
  * E-E-A-T BYLINE + INTERNAL-LINK ARCHITECTURE (additive, finding H7 + links). *
