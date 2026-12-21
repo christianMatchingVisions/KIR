@@ -326,7 +326,11 @@ export function getToplist(config: string, limit?: number): ToplistCasino[] {
       if (limit != null && out.length >= limit) return out;
     }
   }
-  return augmentFromReviews(config, pinManualCasinos(config, out), limit);
+  return augmentFromReviews(
+    config,
+    pinManualCasinos(config, applyConfigAllowlist(config, out)),
+    limit,
+  );
 }
 
 /* -------------------------------------------------------------------------- *
@@ -347,6 +351,36 @@ const MANUAL_PINNED_CONFIGS: Readonly<Record<string, readonly string[]>> = {
   // and its deposits are crypto, so the crypto hub is where it belongs.
   "search-two-krypto": ["betpanda"],
 };
+
+/* -------------------------------------------------------------------------- *
+ * Captured-row allowlists.                                                    *
+ *                                                                             *
+ * The /kryptokasinot/ dump was captured against a loose definition and listed *
+ * eight brands that are not crypto casinos at all (Sportuna, Nova Jackpot,    *
+ * Spinanga, Biamobet, Rooster Bet, Samiland, Lucky Start, Beem) next to the   *
+ * one that is. A hub that answers "parhaat bitcoin-kasinot" with brands that  *
+ * do not take bitcoin is worse than a short hub.                              *
+ *                                                                             *
+ * An ALLOWLIST rather than a blocklist on purpose: the daily WP sync          *
+ * regenerates these dumps, so a blocklist would silently let the next         *
+ * non-crypto brand onto the page. With an allowlist, anything new has to be   *
+ * vetted and added here before it can appear.                                 *
+ *                                                                             *
+ * Configs absent from this map are unfiltered — this affects one hub only.    *
+ * -------------------------------------------------------------------------- */
+const CONFIG_ALLOWED_SLUGS: Readonly<Record<string, readonly string[]>> = {
+  // Owner decision 2026-12-21: keep only genuine crypto brands. Stake is the
+  // one captured row that qualifies; Betpanda arrives via MANUAL_PINNED_CONFIGS
+  // above. More are coming — add their slugs here as they land.
+  "search-two-krypto": ["stake"],
+};
+
+function applyConfigAllowlist(config: string, rows: ToplistCasino[]): ToplistCasino[] {
+  const allowed = CONFIG_ALLOWED_SLUGS[config];
+  if (!allowed) return rows;
+  const keep = new Set(allowed);
+  return rows.filter((c) => c.slug != null && keep.has(c.slug));
+}
 
 function pinManualCasinos(config: string, captured: ToplistCasino[]): ToplistCasino[] {
   const slugs = MANUAL_PINNED_CONFIGS[config];
