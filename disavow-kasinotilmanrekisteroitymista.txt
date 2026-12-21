@@ -1727,3 +1727,85 @@ domain:websitetoolchecker.store
 domain:websitetoolschecker.shop
 domain:whatisdapachecker.store
 domain:winningseo.site
+
+# =========================================================================
+#  REFRESH 2026-12-21  (+42 domains: sitewide link floods)
+#
+#  A different problem from the spam blasts above, and a much larger one.
+#  The 70 biggest referring domains carry ~526,000 links to this site. Almost
+#  all of it is SITEWIDE footer/widget replication, not editorial linking.
+#
+#  WHAT IS NOT DISAVOWED, AND WHY. The owner runs listing deals with casino
+#  operators that include a testimonial on the operator's site. Those are
+#  real commercial relationships, so every partner's MAIN domain is left
+#  alone: stelario.com, fezbet.com, axecasino.com, argocasino.com,
+#  campeonbet.com, zigzag777.com, fightclubcasino.com, 4kasino.com,
+#  casombie.com, zetcasino.com, smokace.com, tradacasino.com, allspins.com,
+#  dozenspins.com, burningbet.com, luckythrillz.com, casinokakadu.com,
+#  casinouniverse.com, onlinecasinolatino.com.
+#
+#  WHAT IS DISAVOWED: the operators' MIRROR domains, which nobody agreed to.
+#  A testimonial deal puts one link on one site. It does not put 101,595
+#  links on 20+ stelario clones (stelario2/4/6/7/9/10/12/19/33/132/729/2413/
+#  10192, .io, .vn, .eu, 917stelario) or 19,563 on a dozen fezbet clones
+#  (fezbet1/3/4/5/6/7/10/11/100/101 and fezbet-7138/-7139/-7186). These are
+#  proxy/mirror hosts with DR 0 and no traffic that replicate the partner's
+#  footer across throwaway domains. Same pattern: axecasino2/3/4,
+#  51/52argocasino, campeonbet1/24, 12zigzag777, fightclubcasino6, 4kasino37.
+#
+#  NON-CASINO SOURCES, no deal behind them:
+#    mrluck.com      218,826 links. Dead since Aug 2022; disavowed anyway.
+#    mvlehti.net      34,999 links, still live. NOT a placement: the article
+#                     at /2022/11/23/kasinot-ilman-rekisteroitymista-.../ is
+#                     a COMPETING affiliate piece targeting this site's own
+#                     brand keyword, and every link in it goes to
+#                     pelicanshockey.com, not here. The 34,999 links come
+#                     from a sitewide element instead.
+#    mediamikes.com   22,764 links. US film site.
+#    ligabold.dk       1,563 links. Danish football site.
+#    gamingnewsroom.com, 9en.us — scraper/aggregator.
+#
+#  Roughly 400,000 junk links removed; every partner relationship intact.
+# =========================================================================
+domain:12zigzag777.com
+domain:51argocasino.com
+domain:52argocasino.com
+domain:917stelario.com
+domain:axecasino2.com
+domain:axecasino3.com
+domain:axecasino4.com
+domain:campeonbet1.com
+domain:campeonbet24.com
+domain:fezbet-7138.com
+domain:fezbet-7139.com
+domain:fezbet-7186.com
+domain:fezbet1.com
+domain:fezbet10.com
+domain:fezbet100.com
+domain:fezbet101.com
+domain:fezbet11.com
+domain:fezbet3.com
+domain:fezbet4.com
+domain:fezbet5.com
+domain:fezbet6.com
+domain:fezbet7.com
+domain:fightclubcasino6.com
+domain:ligabold.dk
+domain:mediamikes.com
+domain:mrluck.com
+domain:mvlehti.net
+domain:stelario1.eu
+domain:stelario1.io
+domain:stelario10.com
+domain:stelario10192.com
+domain:stelario12.com
+domain:stelario132.com
+domain:stelario19.com
+domain:stelario2.com
+domain:stelario2413.com
+domain:stelario33.com
+domain:stelario4.com
+domain:stelario6.com
+domain:stelario7.com
+domain:stelario729.com
+domain:stelario9.com
