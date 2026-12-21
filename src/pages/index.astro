@@ -95,18 +95,18 @@ const anyBySlug = (slug: string): ToplistCasino | undefined =>
  * Royal Rook's MGA licence does not. Both cards carry the tax badge and both
  * reviews say so, so a reader seeing the same offer twice is told which one
  * keeps their winnings. */
-/* Betpanda moved off rank 1 on 2026-12-21 at the owner's request ("move it to
- * another position"). It goes LAST of the five rather than out of the block,
- * which is the smallest change that honours that: nobody else is displaced.
- * It is also the defensible slot — Betpanda's Costa Rica registration means a
- * Finnish player's winnings are taxable, while three of the four brands now
- * above it are EEA-licensed and tax-free. Say the word for a different rank. */
+/* Betpanda removed from the homepage entirely on 2026-12-21 (owner request);
+ * see HOMEPAGE_EXCLUDED_SLUGS below, which also keeps it out of the top-10
+ * overflow. Tuhti takes the freed slot: it is the only remaining manual brand
+ * that is neither a sister of one already fronted — Betbay shares a licence
+ * number with Royal Rook, Lunaloots with NeonStakes — nor weaker on the facts
+ * than what it replaces. Reorder freely. */
 const TOP5_SLUGS = [
   "smasha",
   "royal-rook",
   "kirpee",
   "neonstakes",
-  "betpanda",
+  "tuhti",
 ];
 const topCasinos: ToplistCasino[] = TOP5_SLUGS.map((s) => anyBySlug(s)).filter(
   (c): c is ToplistCasino => c != null,
@@ -122,8 +122,20 @@ const topCasinos: ToplistCasino[] = TOP5_SLUGS.map((s) => anyBySlug(s)).filter(
  * affiliate link and no way in. So the top-10 lead list starts with every
  * manual brand that the top-5 block did not take, in MANUAL_CASINOS order,
  * and the hand-picked scraped leads follow. */
+/* Manual brands kept OFF the homepage entirely (owner request).
+ *
+ * Dropping a brand from TOP5_SLUGS alone does not remove it: the overflow
+ * below fronts the top-10 list with every manual brand the top five did not
+ * take, so it would simply reappear one section lower. A brand listed here is
+ * filtered out of BOTH lists.
+ *
+ * This affects the homepage only. Betpanda keeps its review at
+ * /casino/betpanda/ and its place on the crypto hub, where it belongs — its
+ * bonus is denominated in bitcoin. Removed 2026-12-21. */
+const HOMEPAGE_EXCLUDED_SLUGS: readonly string[] = ["betpanda"];
+
 const MANUAL_OVERFLOW_SLUGS = MANUAL_CASINOS.map((c) => c.slug).filter(
-  (s) => !TOP5_SLUGS.includes(s),
+  (s) => !TOP5_SLUGS.includes(s) && !HOMEPAGE_EXCLUDED_SLUGS.includes(s),
 );
 const TOP10_LEAD_SLUGS = [
   ...MANUAL_OVERFLOW_SLUGS,
