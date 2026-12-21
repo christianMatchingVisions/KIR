@@ -58,6 +58,44 @@ const YEAR_FIXES: readonly YearFix[] = [
     to: "Vuoden 2027 parhaat krypto kasinot",
     reason: "Opening line of the same live ranking.",
   },
+
+  /* The Finnish licensing-reform page, written July 2024 against the ORIGINAL
+   * bill. Parliament changed the timetable: the act was passed in December
+   * 2025 and signed in January 2026, licence applications opened 1 March 2026,
+   * and licensed operators may only begin trading on 1 JULY 2027 — not 2026 as
+   * the page says, and not January 2027 as the first bill proposed.
+   *
+   * Sources: Borenius, "Finland's Gambling Act Reform" (2026-05-28); Waselius,
+   * "Finland Adopts New Gambling Act" (2025-12); valtioneuvosto.fi,
+   * "Finland to open some gambling services to competition".
+   *
+   * This is a factual correction, not a freshness bump: the page currently
+   * tells a Finnish reader the market opens in a year when it does not. The
+   * opening sentence is rewritten to the real date rather than just having its
+   * number swapped, because "Vuonna 2026 Suomi tekee harppauksen… kun maa
+   * virallisesti siirtyy" describes the market opening, which is 2027. */
+  {
+    slug: "suomi-siirtyy-rahapelien-lisenssijarjestelmaan-2026-miten-se-muuttaa-pelaamista-ja-mainontaa",
+    from: "Suomi Siirtyy Rahapelien Lisenssijärjestelmään 2026 – Miten Se Muuttaa Pelaamista ja Mainontaa?",
+    to: "Suomi Siirtyy Rahapelien Lisenssijärjestelmään 2027 – Miten Se Muuttaa Pelaamista ja Mainontaa?",
+    reason: "Market opens 1 July 2027; the 2026 in the heading is simply wrong.",
+  },
+  {
+    slug: "suomi-siirtyy-rahapelien-lisenssijarjestelmaan-2026-miten-se-muuttaa-pelaamista-ja-mainontaa",
+    from:
+      "Vuonna 2026 Suomi tekee merkittävän harppauksen kohti avoimempaa ja " +
+      "kilpailullisempaa rahapelimarkkinaa, kun maa virallisesti siirtyy " +
+      "rahapelien lisenssijärjestelmään.",
+    to:
+      "Suomi siirtyy rahapelien lisenssijärjestelmään <strong>1. heinäkuuta 2027</strong>, " +
+      "jolloin lisensoidut yhtiöt voivat ensimmäistä kertaa tarjota rahapelejä suomalaisille " +
+      "laillisesti ilman Veikkauksen monopolia. Lisenssihakemukset avautuivat jo 1. maaliskuuta " +
+      "2026, ja hakemuksia käsittelee Poliisihallitus 30.6.2027 asti, minkä jälkeen valvonta " +
+      "siirtyy uudelle valvontavirastolle.",
+    reason:
+      "Factual correction: the page stated the wrong year for the market opening. " +
+      "Replaced with the enacted dates rather than a number swap.",
+  },
 ];
 
 /**
